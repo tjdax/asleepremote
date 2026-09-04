@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AsleepRemote - Privacy Policy</title>
+  <title>AsleepRemote - Privacy Policy / 개인정보처리방침</title>
   <style>
     :root { --brand: #6C5CE7; --bg: #0f0d1a; --fg: #e8e6f0; --muted: #a59fc0; --card: #1a1730; }
     * { box-sizing: border-box; }
@@ -27,6 +27,11 @@
     code { background: var(--card); padding: 2px 6px; border-radius: 6px; font-size: .9em; }
     .card { background: var(--card); border: 1px solid #2a2545; border-radius: 14px; padding: 18px 22px; margin: 20px 0; }
     ul { padding-left: 22px; }
+    .lang { display: flex; gap: 8px; margin-top: 12px; }
+    .lang a {
+      color: #fff; text-decoration: none; background: #2a2545;
+      padding: 6px 12px; border-radius: 999px; font-size: .85rem;
+    }
     footer { margin-top: 56px; color: var(--muted); font-size: .85rem; border-top: 1px solid #2a2545; padding-top: 20px; }
   </style>
 </head>
@@ -34,79 +39,140 @@
   <div class="wrap">
     <header>
       <span class="badge">AsleepRemote</span>
-      <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: 2026-06-24</p>
+      <h1>개인정보처리방침 / Privacy Policy</h1>
+      <p class="updated">최종 업데이트: 2026-09-04 · Package: <code>com.tjdax.asleepremote</code></p>
+      <div class="lang">
+        <a href="#ko">한국어</a>
+        <a href="#en">English</a>
+      </div>
     </header>
 
-    <p>
-      AsleepRemote ("the app", "we") is an Android application that lets you
-      control your PC from your phone over Bluetooth. This policy explains what
-      data is processed.
-    </p>
+    <section id="ko">
+      <h2>한국어</h2>
+      <p>
+        AsleepRemote(이하 “앱”)는 스마트폰을 블루투스 HID 장치로 사용해
+        PC를 제어하는 Android 앱입니다. 이 방침은 어떤 데이터가 처리되는지를 설명합니다.
+      </p>
 
-    <div class="card">
-      <h2 style="margin-top:0">Summary</h2>
+      <div class="card">
+        <h2 style="margin-top:0">요약</h2>
+        <ul>
+          <li>키 입력, 터치패드 움직임, 단축키는 개발자에게 전송되지 않습니다. 페어링된 PC로만 블루투스 전송되며 저장·업로드되지 않습니다.</li>
+          <li>앱은 Google AdMob 광고를 표시하며, 광고 제거를 위한 인앱 결제를 제공합니다.</li>
+        </ul>
+      </div>
+
+      <h2>기기에 저장되는 데이터</h2>
       <ul>
-        <li>The app does <strong>not</strong> collect or transmit your keystrokes,
-          touchpad movements or shortcuts to us. Those inputs are sent directly to
-          your paired PC over Bluetooth and are never stored or uploaded.</li>
-        <li>The app shows ads through Google AdMob and offers an in-app purchase to
-          remove them. These services process limited data as described below.</li>
+        <li>앱 설정(테마, 언어, 감도, 햅틱, 스크롤 방향)</li>
+        <li>사용자 지정 단축키</li>
+        <li>광고 제거 구매 여부</li>
       </ul>
-    </div>
+      <p>이 데이터는 Android 기기의 로컬 저장소에만 보관되며 개발자 서버로 전송되지 않습니다. 개발자는 자체 서버를 운영하지 않습니다.</p>
 
-    <h2>Data the app stores on your device</h2>
-    <ul>
-      <li>App settings (theme, language, sensitivity, haptics, scroll preference).</li>
-      <li>Your custom shortcuts.</li>
-      <li>A flag indicating whether ads have been removed.</li>
-    </ul>
-    <p>This data is stored locally on your device using Android shared preferences
-       and is not transmitted to us.</p>
+      <h2>권한</h2>
+      <ul>
+        <li><strong>블루투스</strong> (<code>BLUETOOTH_CONNECT</code> 및 레거시 블루투스 권한): PC 연결 및 키보드/마우스/미디어 입력 전송. 연락처·위치·파일은 읽지 않습니다.</li>
+        <li><strong>인터넷 / 네트워크 상태</strong>: 광고 로드 및 인앱 결제 처리에만 사용합니다.</li>
+        <li><strong>모션 센서(자이로스코프)</strong>: 에어마우스 기능을 위해 기기 안에서만 실시간 처리하며 저장·전송하지 않습니다.</li>
+      </ul>
 
-    <h2>Permissions</h2>
-    <ul>
-      <li><strong>Bluetooth</strong> (<code>BLUETOOTH_CONNECT</code> and legacy
-        Bluetooth permissions): required to connect to your PC and send
-        keyboard/mouse/media input. We do not read your contacts, location or files.</li>
-      <li><strong>Internet / network state</strong>: required only to load ads and
-        process in-app purchases.</li>
-      <li><strong>Motion sensors (gyroscope)</strong>: used on-device for the air
-        mouse feature. Sensor data is processed in real time and is not stored or
-        transmitted.</li>
-    </ul>
+      <h2>제3자 서비스</h2>
+      <ul>
+        <li><strong>Google AdMob</strong> (광고). 광고 식별자 및 광고 제공을 위한 사용 데이터를 처리할 수 있습니다.
+          <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>,
+          <a href="https://support.google.com/admob/answer/6128543">AdMob 데이터 공개</a>.
+          법령이 요구하는 지역에서는 맞춤 광고 전에 동의 화면이 표시됩니다.</li>
+        <li><strong>Google Play 결제</strong> (인앱 구매). 구매 상태는 Google Play가 관리합니다.
+          <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>.</li>
+      </ul>
 
-    <h2>Third-party services</h2>
-    <ul>
-      <li><strong>Google AdMob</strong> (advertising). AdMob may collect advertising
-        identifiers and usage data to serve ads. See
-        <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and
-        <a href="https://support.google.com/admob/answer/6128543">AdMob data disclosure</a>.
-        Where required, a consent prompt is shown before personalized ads are served.</li>
-      <li><strong>Google Play Billing</strong> (in-app purchases). Purchase state is
-        managed by Google Play. See
-        <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
-    </ul>
+      <h2>아동</h2>
+      <p>이 앱은 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다.</p>
 
-    <h2>Children</h2>
-    <p>The app is not directed to children under 13. We do not knowingly collect
-       personal data from children.</p>
+      <h2>이용자의 선택</h2>
+      <ul>
+        <li>인앱 결제로 광고를 제거하면 AdMob을 통한 광고 관련 처리가 중단됩니다.</li>
+        <li>앱 저장공간을 지우거나 삭제하면 기기에 저장된 로컬 데이터가 삭제됩니다.</li>
+      </ul>
 
-    <h2>Your choices</h2>
-    <ul>
-      <li>You can remove ads with the in-app purchase to stop ad-related data
-        processing by AdMob.</li>
-      <li>You can reset locally stored data by clearing the app's storage or
-        uninstalling the app.</li>
-    </ul>
+      <h2>문의</h2>
+      <p>개인정보 관련 문의:
+        <a href="mailto:tjdaxmail@gmail.com">tjdaxmail@gmail.com</a></p>
+    </section>
 
-    <h2>Contact</h2>
-    <p>For privacy questions, contact:
-       <a href="mailto:simtj86@gmial.com">simtj86@gmail.com</a></p>
+    <section id="en">
+      <h2>English</h2>
+      <p>
+        AsleepRemote ("the app", "we") is an Android application that lets you
+        control your PC from your phone over Bluetooth. This policy explains what
+        data is processed.
+      </p>
+
+      <div class="card">
+        <h2 style="margin-top:0">Summary</h2>
+        <ul>
+          <li>The app does <strong>not</strong> collect or transmit your keystrokes,
+            touchpad movements or shortcuts to us. Those inputs are sent directly to
+            your paired PC over Bluetooth and are never stored or uploaded.</li>
+          <li>The app shows ads through Google AdMob and offers an in-app purchase to
+            remove them. These services process limited data as described below.</li>
+        </ul>
+      </div>
+
+      <h2>Data the app stores on your device</h2>
+      <ul>
+        <li>App settings (theme, language, sensitivity, haptics, scroll preference).</li>
+        <li>Your custom shortcuts.</li>
+        <li>A flag indicating whether ads have been removed.</li>
+      </ul>
+      <p>This data is stored locally on your device using Android shared preferences
+         and is not transmitted to us. We do not operate our own backend server.</p>
+
+      <h2>Permissions</h2>
+      <ul>
+        <li><strong>Bluetooth</strong> (<code>BLUETOOTH_CONNECT</code> and legacy
+          Bluetooth permissions): required to connect to your PC and send
+          keyboard/mouse/media input. We do not read your contacts, location or files.</li>
+        <li><strong>Internet / network state</strong>: required only to load ads and
+          process in-app purchases.</li>
+        <li><strong>Motion sensors (gyroscope)</strong>: used on-device for the air
+          mouse feature. Sensor data is processed in real time and is not stored or
+          transmitted.</li>
+      </ul>
+
+      <h2>Third-party services</h2>
+      <ul>
+        <li><strong>Google AdMob</strong> (advertising). AdMob may collect advertising
+          identifiers and usage data to serve ads. See
+          <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and
+          <a href="https://support.google.com/admob/answer/6128543">AdMob data disclosure</a>.
+          Where required, a consent prompt is shown before personalized ads are served.</li>
+        <li><strong>Google Play Billing</strong> (in-app purchases). Purchase state is
+          managed by Google Play. See
+          <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+      </ul>
+
+      <h2>Children</h2>
+      <p>The app is not directed to children under 13. We do not knowingly collect
+         personal data from children.</p>
+
+      <h2>Your choices</h2>
+      <ul>
+        <li>You can remove ads with the in-app purchase to stop ad-related data
+          processing by AdMob.</li>
+        <li>You can reset locally stored data by clearing the app's storage or
+          uninstalling the app.</li>
+      </ul>
+
+      <h2>Contact</h2>
+      <p>For privacy questions, contact:
+         <a href="mailto:tjdaxmail@gmail.com">tjdaxmail@gmail.com</a></p>
+    </section>
 
     <footer>
-      &copy; 2026 AsleepRemote. This page is served as the official privacy policy
-      referenced in the Google Play listing.
+      &copy; 2026 AsleepRemote. This page is the official privacy policy
+      referenced in the Google Play listing for <code>com.tjdax.asleepremote</code>.
     </footer>
   </div>
 </body>
